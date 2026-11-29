@@ -1,0 +1,76 @@
+
+@media screen and (min-width: 1000px) {
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero {
+        position: relative;
+    }
+
+    .hero picture img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+
+    /*DATA CARD */
+
+    .data {
+        position: absolute;
+        top: 2rem;
+        left: 2rem;
+        width: 300px;
+        background-color: var(--card-background);
+        padding: 1.5rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .data h2 {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 0.75rem;
+        border-bottom: none;
+        margin-top: 0;
+    }
+
+    /* WEATHER CARD*/
+
+    .weather {
+        position: absolute;
+        bottom: 2rem;
+        right: 2rem;
+        width: 300px;
+        background-color: var(--card-background);
+        padding: 1.5rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .weather h2 {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 0.75rem;
+        border-bottom: none;
+        margin-top: 0;
+    }
+
+    /* Weather icon using a pseudo-element */
+
+    .weather h2::after {
+        content: " ⛅";
+        font-size: 1.5rem;
+        margin-left: 0.5rem;
+    }
+
+    /* Hide the SVG icon on wide screens */
+
+    .weather-icon {
+        display: none;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+}
